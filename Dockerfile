@@ -44,6 +44,9 @@ RUN npm ci --omit=dev
 # Copy backend source files
 COPY backend/src/ ./src/
 
+# Copy backend script files
+COPY backend/scripts/ ./scripts/
+
 # Shared JSON tables required at runtime by backend/src/utils/compartmentSort.js
 # via ../../../shared/*.json (resolves to /app/shared)
 COPY shared/ /app/shared/
